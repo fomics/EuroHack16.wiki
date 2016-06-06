@@ -3,7 +3,7 @@ Welcome to the EuroHack16 wiki!
 ****
 This page contains material for the EuroHack16 OpenACC hackathon, held July 4-8, 2016 in Lugano Switzerland.  The goal of OpenACC hackathon is to provide application development teams a conducive environment to jump-start development of accelerator-capable versions of their applications by providing access to the best mentors from the GPU community from national labs, vendors and universities. 
 ****
-
+![Lugano at dusk](https://c2.staticflickr.com/4/3913/14940371217_59a4c65568_b.jpg)
 ****
 [[Logging into CSCS machines]]
 

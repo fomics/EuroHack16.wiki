@@ -39,15 +39,11 @@ These OpenACC "wannahaves" were synthesized from the HackPad and other user inpu
 
 ## Application Teams
 
-* [[FluidFlow]]
-* [[LSDALTON]]
-* [[COSMIC Strings]]
-* [[CoreNeuron]]
-* [[GADGET3]]
-* [[ECHAM6]]
-* [[CyQuarks]]
-* [[Supernova]]
-* [[HiPSTAR]]
+* [[RealFluid]]
+* [[Patatrack]]
+* [[RAMSES]]
+* [[Scatterers]]
+* [[Rocket]]
 
 Suggested content for final presentation
 * Maximum 15 minutes total

@@ -1,8 +1,8 @@
 ### Method 1:  Copy to the /project/hack15 directory which is mounted on Ela and Piz Daint (host nodes)
 
-`scp files hckXX@ela.cscs.ch:/project/hack15`
+`scp files hckXX@ela.cscs.ch:/project/hck`
 
-Beware: we all share this directory!
+Beware: we all share this directory!  Create a subdirectory therein.
 
 ### Method 2: Hop over ELA to/from the /scratch partition on Piz Daint (available on host and compute nodes)
 

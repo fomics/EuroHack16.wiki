@@ -79,8 +79,8 @@ mentors will help you generate batch submission scripts. For basic development a
 session can be started on the internal login nodes of Piz Daint. We use the “salloc” command for this
 purpose (salloc only works if you are logged in to the internal login nodes).
 
-When we have been granted a set of processors, we then use the “aprun” command to launch jobs
-on the compute nodes, and the flags that you pass to aprun differ depending upon whether you are
+When we have been granted a set of processors, we then use the “srun” command to launch jobs
+on the compute nodes, and the flags that you pass to srun differ depending upon whether you are
 running MPI or OpenMP parallel applications.
 
 When you have finished your practical you should exit the “salloc” session by typing “exit” so that

@@ -1,6 +1,6 @@
 Most of the participants are new to OpenACC.  So how do you prepare yourself to hit the floor running on the first day?  There are a number of resources available, and we hope that everyone will find a couple of hours of time to go through them.
 
-* Alistair Hart gave the following [Introduction to OpenACC at EuroHack](https://github.com/fomics/EuroHack15/blob/master/doc/intro_to_OpenACC_at_EuroHack.pdf).  This is part of a much more comprehensive [Introduction to OpenACC](https://github.com/fomics/EuroHack15/blob/master/doc/cray_openacc_training_cscs.pdf).
+* Alistair Hart gave the following [Introduction to OpenACC at EuroHack15](https://github.com/fomics/EuroHack15/blob/master/doc/intro_to_OpenACC_at_EuroHack.pdf).  This is part of a much more comprehensive [Introduction to OpenACC](https://github.com/fomics/EuroHack15/blob/master/doc/cray_openacc_training_cscs.pdf).
 
 * [OpenACC Programming and Best Practices Guide](http://www.openacc.org/content/openacc-programming-best-practices-guide) Thanks to Jeff Larkin for sending this out on Jun. 26.
 

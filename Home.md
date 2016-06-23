@@ -42,7 +42,7 @@ These OpenACC "wannahaves" were synthesized from the HackPad and other user inpu
 * [[RealFluid]]
 * [[Patatrack]]
 * [[RAMSES]]
-* [[Scatterers]]
+* [[ART]]
 * [[Rocket]]
 
 Suggested content for final presentation

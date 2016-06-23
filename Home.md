@@ -9,11 +9,11 @@ This page contains material for the EuroHack16 OpenACC hackathon, held July 4-8,
 
 [[Copying files from/to CSCS machines]]
 
+[[Getting Started with OpenACC]]
+
 [[Performance Profiling]]
 
 [[Compiling with Latest Compilers]]
-
-[[Getting Started with OpenACC]]
 
 [[More Advanced OpenACC Topics]]
 
@@ -25,7 +25,7 @@ This page contains material for the EuroHack16 OpenACC hackathon, held July 4-8,
 
 ****
 ## Resources:
-* [HackPad](https://hackpad.com/EuroHack-d3cCRS1X4xr)
+* [SLACK](https://hackpad.com/EuroHack-d3cCRS1X4xr)
 
 ****
 ## OpenACC Wish List:

@@ -65,6 +65,7 @@ default Cray environment, perform the following:
 If you are working with the PGI compiler, one would first have to change the environment:
 
 `module switch PrgEnv-cray PrgEnv-pgi`
+
 `module switch pgi pgi/16.3.0`
 
 The compiler programming environments on the Cray XC30 provides convenient wrappers that you

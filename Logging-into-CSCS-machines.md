@@ -55,6 +55,18 @@ module names as shown in the following table.
 * Intel `PrgEnv-intel`
 * GNU `PrgEnv-gnu`
 
+There are two OpenACC-capable compilers: Cray CCE and NVIDIA PGI
+(the PrgEnv-cray environment is loaded by default).   It is important for the hackathon 
+to use the latest compiler version which is generally NOT the default.  For example, with the 
+default Cray environment, perform the following:
+
+`module switch cce cce/8.4.6`
+
+If you are working with the PGI compiler, one would first have to change the environment:
+
+`module switch PrgEnv-cray PrgEnv-pgi`
+`module switch pgi pgi/16.3.0`
+
 The compiler programming environments on the Cray XC30 provides convenient wrappers that you
 can use for compilation, and these wrappers ensure that any libraries and header files that you have
 loaded through the module command are included or linked automatically.

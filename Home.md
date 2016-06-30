@@ -55,7 +55,7 @@ Suggested content for final presentation
 * We need a copy of your presentation in your team Wiki above.
 
 ****
-[What can you do in Lugano?]
+[[What can you do in Lugano?]]
 
 ![Lugano at dusk](https://c2.staticflickr.com/4/3913/14940371217_59a4c65568_b.jpg)
 

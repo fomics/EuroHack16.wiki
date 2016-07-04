@@ -48,6 +48,10 @@ These OpenACC "wannahaves" were synthesized from the HackPad and other user inpu
 * [[ART]]
 * [[Rocket]]
 
+## Scrums
+Day 1
+[Slide template for Day1 Scrum](EuroHack_Scrum_Day1.pptx)
+
 Suggested content for final presentation
 * Maximum 15 minutes total
 * 1-minute repeat summary of application

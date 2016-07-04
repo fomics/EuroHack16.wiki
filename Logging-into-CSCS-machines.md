@@ -130,7 +130,7 @@ common configuration (but by no means always the most efficient one!) is to run 
 per node, and 8 threads on the 8 cores of the Intel Sandybridge socket. E.g., for 4 processes each
 with 8 threads, you would use:
 
-`salloc --res=course --nodes=4 --time=01:00:00`
+`salloc --res=hackathon --nodes=4 --time=01:00:00`
 
 and you will then be given back your prompt.
 

@@ -26,7 +26,7 @@ This page contains material for the EuroHack16 OpenACC hackathon, held July 4-8,
 
 ****
 ## Resources:
-* [SLACK](https://hackpad.com/EuroHack-d3cCRS1X4xr)
+* [SLACK](https://eurohack16.slack.com)
 
 ****
 ## OpenACC Wish List:

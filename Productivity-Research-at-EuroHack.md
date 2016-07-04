@@ -1,6 +1,6 @@
 This page is intended for the Productivity data collection for Sandra Wienke's dissertation. We would be appreciative if developers could fill out the following survey:
 
-**Survey **(until July 4th, 2016):
+**Survey** (until July 4th, 2016):
 * [Survey for CUDA-based applications](https://www.soscisurvey.de/ksHack16/?q=CUDA)
 * [Survey for OpenACC-based applications](https://www.soscisurvey.de/ksHack16/?q=OpenACC)
 

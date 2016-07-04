@@ -1,15 +1,16 @@
 This page is intended for the Productivity data collection for Sandra Wienke's dissertation. We would be appreciative if developers could fill out the following survey:
 
-Survey (until July 4th, 2016):
+**Survey **(until July 4th, 2016):
 * [Survey for CUDA-based applications](https://www.soscisurvey.de/ksHack16/?q=CUDA)
 * [Survey for OpenACC-based applications](https://www.soscisurvey.de/ksHack16/?q=OpenACC)
 
-Effort Log tool (during Hackathon week):
-1) On ELA/ CSCS (if you don't want to install QT 5 by your own):
-     cp /project/hck/effortlog/effort-log_v0.7.3_linux64 .
-     ./effort-log_v0.7.3_linux64
-2) On any machine/ laptop/... (Win, Lin, OSX):
-https://github.com/julianmi/effort-log
+**Effort Log tool** (during Hackathon week):  
+* On ELA/ CSCS (if you don't want to install QT 5 by your own):  
+     `cp /project/hck/effortlog/effort-log_v0.7.3_linux64 .`  
+     `./effort-log_v0.7.3_linux64`  
+* On any machine/ laptop/... (Win, Lin, OSX - compile or use binaries):  
+https://github.com/julianmi/effort-log  
 
-Sandra's [Productivity Research Presentation](https://github.com/fomics/EuroHack16/blob/master/doc/Wienke_DevelopmentProductivity_2016_Hackathon.pdf)
+**Sandra's [Productivity Research Presentation]**  
+https://github.com/fomics/EuroHack16/blob/master/doc/Wienke_DevelopmentProductivity_2016_Hackathon.pdf
 

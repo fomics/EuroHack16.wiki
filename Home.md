@@ -8,6 +8,8 @@ This page contains material for the EuroHack16 OpenACC hackathon, held July 4-8,
 
 [[Logging into CSCS machines]]
 
+[[Productivity Research at EuroHack]]
+
 [[Copying files from/to CSCS machines]]
 
 [[Getting Started with OpenACC]]

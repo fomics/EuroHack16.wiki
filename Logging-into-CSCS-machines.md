@@ -76,9 +76,6 @@ The wrapper command for Fortran codes is `ftn`
 The wrapper command for C++ codes is `CC`
 The wrapper command for C codes is `cc`
 
-For GPU compilation and execution you need to the load the following module:
-
-`module load craype-accel-nvidia35`
 
 You just need to use these wrappers and they will take care of adding the include paths and linking
 the libraries. You may need to load additional modules, and then the wrappers will again take care of
@@ -88,6 +85,10 @@ You will just need to compile an executable from a single source file as in this
 code:
 
 `ftn -O2 mpiexercise1.f90 -o myexe1`
+
+For GPU compilation and execution you need to the load the following module:
+
+`module load craype-accel-nvidia35`
 
 ### Running your code
 

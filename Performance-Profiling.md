@@ -6,9 +6,9 @@ Mandes Schoenherr of Cray has written an overview of profiling tools on an XC40 
 
 [Cray Performance Analysis Toolkits](https://wickie.hlrs.de/platforms/index.php/CRAY_XC40_Tools#Perftools_:_Performance_Analysis_Tool_Kit)
 
-**Profiling OpenACC programs** There are a number of ways to get simple profiling and debugging information, often only by turning on environment variables.  Alistair has put together a quick overview of these simple techniques for both Cray and PGI.
+**Profiling OpenACC programs** There are a number of ways to get simple profiling and debugging information, often only by turning on environment variables.  Alistair and Mandes have put together a quick overview of these simple techniques for both Cray and PGI.
 
-[Getting Feedback at EuroHack](https://github.com/fomics/EuroHack15/blob/master/doc/getting_feedback_at_EuroHack.pdf)
+[Getting Feedback at EuroHack](https://github.com/fomics/EuroHack16/blob/master/doc/getting_feedback_atEuroHack.pdf)
 
 There are more complicated tools to profile OpenACC programs, which give you a nicer presentation of information.
 As with all technology,  _the devil is in the details_.   Jean-Guillaume Piccinali and Ben Cumming put together the following profiling example for various programming paradigms, including OpenACC:

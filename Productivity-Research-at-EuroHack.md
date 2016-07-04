@@ -5,6 +5,7 @@ This page is intended for the Productivity data collection for Sandra Wienke's d
 * [Survey for OpenACC-based applications](https://www.soscisurvey.de/ksHack16/?q=OpenACC)
 
 **Effort Log tool** (during Hackathon week):  
+Some information on tool usage (milestones!) in slide deck (see below) - or ask!   
 * On ELA/ CSCS (if you don't want to install QT 5 by your own):  
      `cp /project/hck/effortlog/effort-log_v0.7.3_linux64 .`  
      `./effort-log_v0.7.3_linux64`  

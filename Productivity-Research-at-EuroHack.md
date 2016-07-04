@@ -6,8 +6,8 @@ Survey (until July 4th, 2016):
 
 Effort Log tool (during Hackathon week):
 * On ELA/ CSCS (if you don't want to install QT 5 by your own):
-    cp /project/hck/effortlog/effort-log_v0.7.3_linux64 .
-    ./effort-log_v0.7.3_linux64
+     cp /project/hck/effortlog/effort-log_v0.7.3_linux64 .
+     ./effort-log_v0.7.3_linux64
 * On any machine/ laptop/... (Win, Lin, OSX):
 https://github.com/julianmi/effort-log
 

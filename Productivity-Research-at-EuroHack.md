@@ -13,7 +13,9 @@ Some information on tool usage (milestones!) in slide deck (see below) - or ask!
      `cp /project/hck/effortlog/effort-log_v0.7.3_linux64 .`  
      `./effort-log_v0.7.3_linux64`  
 * On any machine/ laptop/... (Win, Lin, OSX - compile or use binaries):  
-https://github.com/julianmi/effort-log  
+https://github.com/julianmi/effort-log      
+
+Please send json-files to wienke@itc.rwth-aachen.de until July 22nd! Thank you!!!
 
 **Sandra's [Productivity Research Presentation]**  
 https://github.com/fomics/EuroHack16/blob/master/doc/Wienke_DevelopmentProductivity_2016_Hackathon.pdf

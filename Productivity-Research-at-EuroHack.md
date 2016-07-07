@@ -3,9 +3,12 @@ This page is intended for the Productivity data collection for Sandra Wienke's d
 **Survey on Impact Factors** (until July 22nd, 2016) => it only takes 5 minutes!    
  https://www.soscisurvey.de/factorsEffort/
 
-**Survey** (until July 4th, 2016):
+**Post (Knowledge) Survey** (until July 22nd, 2016):    
+Same questions as for the pre knowledge survey => much faster to answer!
 * [Survey for CUDA-based applications](https://www.soscisurvey.de/ksHack16/?q=CUDA)
 * [Survey for OpenACC-based applications](https://www.soscisurvey.de/ksHack16/?q=OpenACC)
+
+Password: EuroHack
 
 **Effort Log tool** (during Hackathon week):  
 Some information on tool usage (milestones!) in slide deck (see below) - or ask!   

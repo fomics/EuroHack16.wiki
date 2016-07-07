@@ -3,6 +3,7 @@ This page is intended for the Productivity data collection for Sandra Wienke's d
 **Survey on Impact Factors** (until July 22nd, 2016) => it only takes 5 minutes!    
  https://www.soscisurvey.de/factorsEffort/
 
+    
 **Post (Knowledge) Survey** (until July 22nd, 2016):    
 Same questions as for the pre knowledge survey => much faster to answer!
 * [Survey for CUDA-based applications](https://www.soscisurvey.de/ksHack16/?q=CUDA)
@@ -10,6 +11,7 @@ Same questions as for the pre knowledge survey => much faster to answer!
 
 Password: EuroHack
 
+    
 **Effort Log tool** (during Hackathon week):  
 Some information on tool usage (milestones!) in slide deck (see below) - or ask!   
 * On ELA/ CSCS (if you don't want to install QT 5 by your own):  
@@ -20,6 +22,7 @@ https://github.com/julianmi/effort-log
 
 Please send json-files to wienke@itc.rwth-aachen.de until July 22nd! Thank you!!!
 
+    
 **Sandra's [Productivity Research Presentation]**  
 https://github.com/fomics/EuroHack16/blob/master/doc/Wienke_DevelopmentProductivity_2016_Hackathon.pdf
 

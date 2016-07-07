@@ -1,4 +1,7 @@
-This page is intended for the Productivity data collection for Sandra Wienke's dissertation. We would be appreciative if developers could fill out the following survey:
+This page is intended for the Productivity data collection for Sandra Wienke's dissertation. We would be appreciative if developers could fill out the following survey:    
+
+**Survey on Impact Factors** (until July 22nd, 2016) => it only takes 5 minutes!    
+ https://www.soscisurvey.de/factorsEffort/
 
 **Survey** (until July 4th, 2016):
 * [Survey for CUDA-based applications](https://www.soscisurvey.de/ksHack16/?q=CUDA)

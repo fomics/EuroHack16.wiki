@@ -20,7 +20,7 @@ Some information on tool usage (milestones!) in slide deck (see below) - or ask!
 * On any machine/ laptop/... (Win, Lin, OSX - compile or use binaries):  
 https://github.com/julianmi/effort-log      
 
-Please send json-files to wienke@itc.rwth-aachen.de until July 22nd! I will store it anonymously. Thank you!!!    
+Please send _json-files_ of your logs (_.pro files_ are welcome too) to wienke@itc.rwth-aachen.de until July 22nd! I will store it anonymously. Thank you!!!    
 If you feel that this does not give you sufficient anonymity, please feel free to anonymously upload the files to a dedicated and safe direction on our [[university server]].
 
     

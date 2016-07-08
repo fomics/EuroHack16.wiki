@@ -1,7 +1,7 @@
 RWTH Aachen University provides the Gigamove service to upload files. You do not have to denote any personal information. Your file will be stored seperately from others and is only visible to Sandra Wienke.    
 Unfortunately, you can only upload one file per link.     
 
-Please try one of the following links that is not already taken (you will get an option to select your (single) file for upload). **One file per link** (if you have multiple files, please zip these)!    
+Please try one of the following links that is not already taken (you will get an option to select your (single) file for upload). **One file per link** (if you have multiple files, please zip these)! **Do NOT overwrite existing files please (you will see that a file has already been uploaded)!**    
 a) https://gigamove.rz.rwth-aachen.de/sponsoredUpload/id/dieYaAeABpfwJf    
 b) https://gigamove.rz.rwth-aachen.de/sponsoredUpload/id/5MixcSHTjYLmKq    
 c) https://gigamove.rz.rwth-aachen.de/sponsoredUpload/id/7a7b4MRUdUoeEz    

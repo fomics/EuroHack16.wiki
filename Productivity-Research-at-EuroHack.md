@@ -21,7 +21,7 @@ Some information on tool usage (milestones!) in slide deck (see below) - or ask!
 https://github.com/julianmi/effort-log      
 
 Please send json-files to wienke@itc.rwth-aachen.de until July 22nd! I will store it anonymously. Thank you!!!    
-If you feel that this does not give you sufficient anonymity, please feel free to anonymously upload the files to a dedicated and safe direction on our [university server].
+If you feel that this does not give you sufficient anonymity, please feel free to anonymously upload the files to a dedicated and safe direction on our [[university server]].
 
     
 **Sandra's [Productivity Research Presentation]**  

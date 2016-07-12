@@ -18,14 +18,6 @@ This page contains material for the EuroHack16 OpenACC hackathon, held July 4-8,
 
 [[Compiling with Latest Compilers]]
 
-[[More Advanced OpenACC Topics]]
-
-[[Interfacing-OpenACC-with-cuFFT,-BLAS,-MKL,-FFTW]]
-
-[[cuBLAS-&-cuRAND-examples]]
-
-[[Multiple-MPI-processes-using-the-same-GPU]]
-
 ****
 ## Resources:
 * [SLACK](https://eurohack16.slack.com)
